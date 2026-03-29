@@ -1,0 +1,7 @@
+**/node_modules/
+**/.env
+*.pdf
+**/dist/
+**/.next/
+**/.chroma/
+**/chroma_db/
